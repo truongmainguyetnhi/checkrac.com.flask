@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 21
+names: ['cardboard', 'cigarette', 'e-waste', 'foam', 'food_animal', 'food_egg', 'food_plant', 'glass', 'glass_bottle', 'glass_ceramic', 'glass_ceramic_cup', 'glass_cup', 'metal', 'otherwaste', 'paper', 'paper_cup', 'paper_napkin', 'plastic', 'plastic_bag', 'plastic_bottle', 'plastic_cup']
+
+roboflow:
+  workspace: nguyet-nhi
+  project: waste_classification-pgfcg
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/nguyet-nhi/waste_classification-pgfcg/dataset/2
