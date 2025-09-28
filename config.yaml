@@ -1,0 +1,31 @@
+path: data/sample_1000
+
+train: images/train
+val: images/val
+test: images/test
+
+#classes
+nc: 21
+names:
+  0: cardboard
+  1: food_plant
+  2: glass
+  3: metal
+  4: otherwaste
+  5: paper
+  6: plastic
+  7: plastic_bag
+  8: foam
+  9: cigarette
+  10: plastic_cup
+  11: plastic_bottle
+  12: e-waste
+  13: glass_ceramic
+  14: glass_cup
+  15: glass_bottle
+  16: paper_napkin
+  17: glass_ceramic_cup
+  18: food_egg
+  19: food_animal
+  20: paper_cup
+

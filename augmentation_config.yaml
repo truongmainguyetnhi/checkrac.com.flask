@@ -1,0 +1,25 @@
+class_augmentations:
+  2:  #glass (348 mẫu)
+    degrees: 30      #Tăng xoay mạnh hơn
+    mixup: 0.7       #Tăng cường kết hợp ảnh
+    hsv_h: 0.05      #Thay đổi màu sắc
+  9:  #cigarette(406 mẫu)
+    flipud: 0.5      #Lật dọc mạnh hơn
+    degrees: 35      #Xoay nhiều góc
+    perspective: 0.003  # Biến dạng phối cảnh
+  12: # e-waste (493 mẫu)  # Bổ sung
+    copy_paste: 0.6
+    hsv_h: 0.04
+  14: #glass_cup (295 mẫu)
+    scale: 0.8       #Phóng to/nhỏ mạnh hơn
+    shear: 0.4       #Nghiêng đối tượng
+  16: #paper_napkin (154 mẫu)
+    copy_paste: 0.7  #Tăng sao chép đối tượng
+    hsv_h: 0.06
+    flipud: 0.6
+  20: #paper_cup (232 mẫu)
+    perspective: 0.004
+    degrees: 40
+  13: # glass_ceramic (405 mẫu)  # Bổ sung
+    mixup: 0.5
+    shear: 0.3
